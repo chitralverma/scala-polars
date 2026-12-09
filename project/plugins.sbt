@@ -2,7 +2,7 @@ addSbtPlugin("com.github.sbt" % "sbt-java-formatter" % "0.12.0")
 
 addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.6.1")
 
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 addSbtPlugin("com.github.sbt" % "sbt-jacoco" % "3.6.0")
 
